@@ -99,7 +99,7 @@ models/sentiment_model.joblib
 ```
 
 If you need to generate it, place the Amazon dataset in `data/`
-using the filename expected by `train.py`, then run:
+using the filename expected by Save the dataset as data/amazon_reviews.tsv., then run:
 
 ```powershell
 .\.venv\Scripts\python.exe train.py
