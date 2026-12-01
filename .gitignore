@@ -1,0 +1,9 @@
+.venv/
+.venv-check/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+frontend/node_modules/
+frontend/dist/
