@@ -6,7 +6,7 @@ from fastapi import File, HTTPException, UploadFile
 
 from pathlib import Path
 
-from httpcore2 import request
+#from httpcore2 import request
 import joblib
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
